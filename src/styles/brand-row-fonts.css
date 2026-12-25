@@ -1,0 +1,7 @@
+/* 첫 페이지 브랜드 줄 글꼴 — 화면에 나오는 글자만 담은 부분 글꼴(Google Fonts text= 로 받아 저장, SIL OFL 1.1). */
+@font-face { font-family: 'Black Han Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/brand-rows/black-han-sans-400.woff2') format('woff2'); }
+@font-face { font-family: 'Noto Serif KR'; font-style: normal; font-weight: 900; font-display: swap; src: url('/fonts/brand-rows/noto-serif-kr-900.woff2') format('woff2'); }
+@font-face { font-family: 'Do Hyeon'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/brand-rows/do-hyeon-400.woff2') format('woff2'); }
+@font-face { font-family: 'Gothic A1'; font-style: normal; font-weight: 900; font-display: swap; src: url('/fonts/brand-rows/gothic-a1-900.woff2') format('woff2'); }
+@font-face { font-family: 'Nanum Myeongjo'; font-style: normal; font-weight: 800; font-display: swap; src: url('/fonts/brand-rows/nanum-myeongjo-800.woff2') format('woff2'); }
+@font-face { font-family: 'Hahmlet'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/brand-rows/hahmlet-700.woff2') format('woff2'); }

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "1-1",
+    "path": "/login",
+    "as": "guest",
+    "device": "desktop",
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "link",
+          "name": "광고주 요청한 캠페인"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "link",
+          "name": "인플루언서 모집 캠페인에"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "link",
+          "name": "운영자 요청을 검토"
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "1-2",
+    "path": "/admin",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "css": "h1 + span[title]{margin-left:12px}"
+      }
+    ],
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "css": "nav[aria-label='운영자 메뉴'] ul"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "button",
+          "name": "사용 안내"
+        },
+        "place": "bl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "css": "header [role=status]"
+        },
+        "place": "bl"
+      },
+      {
+        "n": 4,
+        "target": {
+          "text": "샘플 데이터 포함"
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "1-3",
+    "path": "/admin",
+    "as": "admin",
+    "device": "desktop",
+    "viewport": {
+      "height": 823
+    },
+    "steps": [
+      {
+        "click": {
+          "role": "button",
+          "name": "사용 안내"
+        }
+      },
+      {
+        "wait": 600
+      },
+      {
+        "css": "video::-webkit-media-controls{display:none!important} [role=dialog] h3{width:fit-content;padding-right:12px} [role=presentation]>[aria-hidden=true]{background:#fff!important}"
+      }
+    ],
+    "clip": {
+      "role": "dialog"
+    },
+    "pad": 0,
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "css": "[role=dialog] video"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "heading",
+          "name": "이 화면 · 홈"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "heading",
+          "name": "운영자 전체 흐름"
+        },
+        "place": "tr"
+      }
+    ]
+  },
+  {
+    "id": "1-4",
+    "path": "/admin",
+    "as": "admin",
+    "device": "mobile",
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "button",
+          "name": "메뉴 열기"
+        },
+        "place": "br"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "button",
+          "name": "사용 안내"
+        },
+        "place": "bl"
+      }
+    ]
+  }
+]

@@ -1,0 +1,175 @@
+/* simfle 사용설명서 인쇄 스타일 — A4, simfle 브랜드(Ink #0F0F10 + Lime #C8F031). scripts/guide/build.mjs 가 씁니다. */
+@page { size: A4; margin: 20mm 16mm 18mm 16mm; }
+@page cover { margin: 0; }
+
+:root {
+  --ink: #0f0f10;
+  --lime: #c8f031;
+  --body: #3a3a3a;
+  --sub: #5c5c5c;
+  --dim: #8a8a86;
+  --line: #e4e4e0;
+  --soft: #f4f4f1;
+  --blue: #0060e0;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  margin: 0;
+  color: var(--body);
+  font-family: 'IBM Plex Sans KR', 'Apple SD Gothic Neo', sans-serif;
+  font-size: 10.2pt;
+  line-height: 1.72;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+h1, h2, h3, h4 { color: var(--ink); font-weight: 700; line-height: 1.35; letter-spacing: -0.01em; }
+strong { color: var(--ink); font-weight: 700; }
+code { font-family: 'IBM Plex Mono', 'IBM Plex Sans KR', ui-monospace, monospace; font-size: 0.92em; background: var(--soft); border-radius: 3px; padding: 0 2px; word-spacing: -0.25em; }
+.tip code, .caution code { background: #fff; }
+a { color: var(--ink); text-decoration: underline; text-underline-offset: 2px; }
+.btn { color: var(--ink); font-weight: 700; white-space: nowrap; }
+span.nw { white-space: nowrap; }
+.mark { background: var(--lime); color: var(--ink); padding: 0 0.12em; }
+
+/* ── 표지 ─────────────────────────────────────────── */
+.cover { page: cover; position: relative; width: 210mm; height: 297mm; padding: 0 22mm; display: flex; flex-direction: column; break-after: page; }
+.cover .bar { position: absolute; left: 0; right: 0; top: 0; height: 8mm; background: var(--ink); }
+.cover .brand { margin-top: 30mm; display: flex; align-items: center; gap: 4mm; }
+.cover .brand img.symbol { width: 15mm; height: 15mm; }
+.cover .brand .wm { height: 6.4mm; }
+.cover .brand .owner { font-size: 9pt; color: var(--sub); margin-top: 1mm; }
+.cover .audience { margin-top: 26mm; font-size: 10pt; color: var(--sub); }
+.cover h1 { margin: 3mm 0 0; font-size: 34pt; letter-spacing: -0.03em; line-height: 1.2; }
+.cover .lead { margin: 6mm 0 0; max-width: 140mm; font-size: 12pt; line-height: 1.6; color: var(--body); }
+.cover .hero-wrap { margin-top: auto; }
+.cover img.hero { display: block; width: 100%; height: auto; }
+.cover .steps { display: flex; justify-content: space-around; margin-top: 2mm; font-size: 9pt; color: var(--sub); }
+.cover .steps i { font-style: normal; color: var(--dim); }
+.cover .meta { margin: 14mm 0 22mm; border-top: 1px solid var(--line); padding-top: 5mm; display: grid; grid-template-columns: 30mm 60mm 1fr; gap: 2mm 6mm; font-size: 8.5pt; color: var(--sub); }
+.cover .meta b { display: block; color: var(--ink); font-size: 9pt; margin-bottom: 1mm; }
+
+/* ── 차례 ─────────────────────────────────────────── */
+.toc { break-after: page; }
+.toc h2 { font-size: 22pt; margin: 0 0 8mm; }
+.toc ol { list-style: none; margin: 0; padding: 0; }
+.toc li { display: grid; grid-template-columns: 11mm 1fr 12mm; column-gap: 3mm; padding: 3.2mm 0; border-bottom: 1px solid var(--line); break-inside: avoid; }
+.toc .no { font-weight: 700; color: var(--ink); font-size: 12pt; }
+.toc .no .chip { display: inline-block; min-width: 7mm; padding: 0 1.2mm; background: var(--lime); text-align: center; border-radius: 2px; }
+.toc .t { font-weight: 700; color: var(--ink); font-size: 11.5pt; }
+.toc .d { grid-column: 2; font-size: 8.6pt; color: var(--sub); line-height: 1.55; margin-top: 0.6mm; }
+.toc .p { grid-row: 1; grid-column: 3; text-align: right; font-weight: 700; color: var(--ink); font-family: 'IBM Plex Mono', monospace; }
+.toc .group { margin: 7mm 0 1mm; font-size: 9pt; color: var(--sub); font-weight: 700; }
+.toc .note { margin-top: 6mm; font-size: 8.6pt; color: var(--sub); }
+.toc-app { break-inside: avoid; }
+
+/* ── 장 표지(장 머리) ─────────────────────────────── */
+.chapter { break-before: page; }
+/* 요약본(원고 머리 layout: compact): 장을 새 쪽에서 시작하지 않고 앞 장에 이어 붙입니다(차례 다음 첫 장은 새 쪽). */
+.compact .chapter { break-before: auto; margin-top: 12mm; }
+.compact .toc + .chapter { margin-top: 0; }
+.compact .ch-start { break-inside: avoid; }
+/* 요약본의 장 머리는 작게(소절 목록은 차례에만 둠), 그림 높이 상한도 조금 낮춥니다. */
+.compact .chapter-head { grid-template-columns: 1fr 30mm; padding-bottom: 3mm; margin-bottom: 4mm; }
+.compact .chapter-head img.ill { width: 30mm; height: 30mm; }
+.compact .chapter-head h2 { font-size: 20pt; }
+.compact .chapter-head .subtitle { margin-bottom: 0; }
+.compact .chapter-head ol.sections { display: none; }
+.compact figure.shot img { max-height: 100mm; }
+.chapter-head { position: relative; display: grid; grid-template-columns: 1fr 44mm; gap: 6mm; align-items: start; padding-bottom: 5mm; margin-bottom: 6mm; border-bottom: 1px solid var(--line); }
+.chapter-head .kicker { font-size: 10pt; font-weight: 700; color: var(--ink); }
+.chapter-head .kicker span { display: inline-block; background: var(--lime); padding: 0.3mm 1.6mm; border-radius: 2px; }
+.chapter-head h2 { margin: 2mm 0 1.5mm; font-size: 24pt; letter-spacing: -0.02em; }
+.chapter-head .subtitle { margin: 0 0 4mm; font-size: 11pt; color: var(--sub); }
+.chapter-head ol.sections { list-style: none; margin: 0; padding: 0; font-size: 9pt; color: var(--body); }
+.chapter-head ol.sections li { display: grid; grid-template-columns: 10mm 1fr; padding: 0.4mm 0; }
+.chapter-head ol.sections li b { font-weight: 500; color: var(--sub); font-family: 'IBM Plex Mono', monospace; font-size: 8.6pt; }
+.chapter-head img.ill { width: 44mm; height: 44mm; object-fit: contain; }
+.chapter-head .marker { position: absolute; left: 0; top: 0; font-size: 1px; color: #ffffff; }
+.applink { font-size: 8.8pt; color: var(--sub); margin: -2mm 0 5mm; }
+
+h3 { font-size: 13.5pt; margin: 8mm 0 3mm; break-after: avoid; }
+h3 .num { font-family: 'IBM Plex Mono', monospace; font-weight: 500; color: var(--sub); margin-right: 2.4mm; font-size: 12pt; }
+h4 { font-size: 11pt; margin: 6mm 0 2mm; break-after: avoid; }
+p { margin: 0 0 3mm; orphans: 3; widows: 3; }
+
+/* 번호 단계 */
+ol.steps { list-style: none; counter-reset: s; margin: 2mm 0 4mm; padding: 0; }
+ol.steps > li { counter-increment: s; position: relative; padding-left: 9.5mm; margin: 0 0 2.6mm; break-inside: avoid; }
+ol.steps > li::before {
+  content: counter(s); position: absolute; left: 0; top: 0.2mm;
+  width: 6.4mm; height: 6.4mm; border-radius: 50%; background: var(--ink); color: #fff;
+  font: 700 8.6pt/6.4mm 'IBM Plex Mono', monospace; text-align: center;
+}
+ul { margin: 0 0 3.5mm; padding-left: 5mm; }
+ul li { margin: 0 0 1.2mm; }
+ul li::marker { color: var(--dim); }
+
+/* 팁·주의 */
+.tip, .caution { margin: 3mm 0 4mm; padding: 3mm 4mm; border-radius: 2mm; font-size: 9.4pt; break-inside: avoid; }
+.tip { background: var(--soft); border-left: 1.2mm solid var(--lime); }
+.caution { background: #fff7ed; border-left: 1.2mm solid #b45309; }
+.tip .label, .caution .label { font-weight: 700; color: var(--ink); margin-right: 2mm; }
+
+/* 그림 */
+figure.shot { margin: 3mm 0 5mm; break-inside: avoid; }
+figure.shot img { display: block; max-width: 100%; max-height: 118mm; margin: 0 auto; border: 1px solid var(--line); border-radius: 1.6mm; }
+figure.shot figcaption { margin-top: 2mm; font-size: 8.8pt; color: var(--sub); text-align: center; }
+figure.shot figcaption b { color: var(--ink); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; align-items: end; }
+.pair figure.shot { margin: 3mm 0 5mm; }
+
+/* 휴대폰 틀 안 화면(Higgsfield 휴대폰 틀 + 실제 캡처) */
+figure.shot.phone .device { position: relative; height: 104mm; margin: 0 auto; }
+figure.shot.phone .device img { position: absolute; border: 0; max-height: none; margin: 0; }
+figure.shot.phone .device img.screen { object-fit: cover; object-position: top center; }
+figure.shot.phone .device img.frame { inset: 0; width: 100%; height: 100%; }
+.pair figure.shot.phone .device { height: 104mm; }
+
+/* 역할 카드 */
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 3mm 0 5mm; }
+.card { border: 1px solid var(--line); border-radius: 2.4mm; padding: 4mm; break-inside: avoid; }
+.card img { display: block; width: 26mm; height: 26mm; object-fit: contain; margin: 0 0 2mm; }
+.card h4 { margin: 0 0 1.2mm; font-size: 10.5pt; }
+.card p { margin: 0; font-size: 8.8pt; line-height: 1.6; color: var(--body); }
+
+/* 표 */
+.table-title { margin: 4mm 0 1.5mm; font-size: 9.4pt; font-weight: 700; color: var(--ink); break-after: avoid; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 4.5mm; font-size: 8.9pt; line-height: 1.55; break-inside: auto; }
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+th { text-align: left; background: var(--soft); color: var(--ink); font-weight: 700; padding: 1.8mm 2.4mm; border-bottom: 1px solid #d2d2ce; }
+td { padding: 1.8mm 2.4mm; border-bottom: 1px solid var(--line); vertical-align: top; }
+/* 표 칸은 낱말 단위로만 줄을 바꿉니다(본문의 overflow-wrap:anywhere 가 칸 최소 폭을 글자 하나로 줄여 '운/영/자'처럼 끊기던 문제). */
+th, td { overflow-wrap: break-word; }
+th.nw, td.nw, td code { white-space: nowrap; }
+.tbl { margin: 0 0 4.5mm; }
+.tbl table { margin: 0; }
+.tbl.keep { break-inside: avoid; }
+.tbl .table-title { margin-top: 4mm; }
+thead tr.cap th { background: none; border-bottom: 0; padding: 4mm 0 1.5mm; font-size: 9.4pt; }
+pre.code { font-family: 'IBM Plex Mono', 'IBM Plex Sans KR', ui-monospace, monospace; font-size: 8.8pt; line-height: 1.6; background: var(--soft); border-radius: 1.6mm; padding: 3mm 4mm; margin: 2mm 0 4.5mm; white-space: pre; overflow-wrap: normal; break-inside: avoid; }
+
+/* 상태 배지(부록 상태표) */
+.badge { display: inline-block; padding: 0 1.8mm; border-radius: 1.2mm; font-size: 8.4pt; font-weight: 500; border: 1px solid; white-space: nowrap; }
+.badge.amber { background: #fffbeb; color: #92400e; border-color: #fde68a; }
+.badge.blue { background: #e1f1ff; color: #0050bd; border-color: #99ceff; }
+.badge.green { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
+.badge.red { background: #fff1f2; color: #be123c; border-color: #fecdd3; }
+.badge.violet { background: #f5f3ff; color: #5b21b6; border-color: #ddd6fe; }
+.badge.slate { background: #f8fafc; color: #475569; border-color: #e2e8f0; }
+.badge.orange { background: #fff7ed; color: #c2410c; border-color: #fed7aa; }
+.badge.cyan { background: #ecfeff; color: #0e7490; border-color: #a5f3fc; }
+
+/* 화면용(브라우저로 열 때) */
+@media screen {
+  body { background: #e9e9e6; }
+  .sheet { max-width: 210mm; margin: 8mm auto; background: #fff; padding: 20mm 16mm; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .cover { margin: 8mm auto; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+}
+
+/* ── 소절 삽화(@art) ──────────────────────────────── */
+img.spot { float: right; width: 30mm; height: 30mm; object-fit: contain; margin: 0 0 2mm 6mm; }
+h3, h4, figure.shot, .pair, table, .table-title, .cards { clear: both; }
+

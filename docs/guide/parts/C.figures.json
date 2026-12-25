@@ -1,0 +1,73 @@
+[
+  {
+    "id": "C-1",
+    "path": "/admin/settings",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "css": "#auth summary"
+        }
+      }
+    ],
+    "clip": {
+      "css": "#auth"
+    },
+    "pad": 1
+  },
+  {
+    "id": "C-2",
+    "path": "/admin/settings",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "css": "#integrations summary"
+        }
+      },
+      {
+        "css": "#integrations details div:has(> section){display:none!important}"
+      }
+    ],
+    "clip": {
+      "css": "#integrations"
+    },
+    "pad": 1
+  },
+  {
+    "id": "C-3",
+    "path": "/admin/settings",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "css": "#integrations summary"
+        }
+      }
+    ],
+    "clip": {
+      "css": "#integrations details div:has(> section) > section:first-child"
+    },
+    "pad": 8
+  },
+  {
+    "id": "C-4",
+    "path": "/admin/settings",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "css": "#integrations summary"
+        }
+      }
+    ],
+    "clip": {
+      "css": "#integrations details div:has(> section) > section:last-child"
+    },
+    "pad": 8
+  }
+]

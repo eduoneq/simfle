@@ -1,0 +1,82 @@
+{
+  "figures": [
+    {
+      "id": "A-1",
+      "path": "/influencer/forgot",
+      "as": "guest",
+      "device": "mobile",
+      "steps": [
+        {
+          "wait": 600
+        },
+        {
+          "css": "footer{padding-bottom:48px!important}"
+        }
+      ],
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "label": "이메일"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "role": "button",
+            "name": "재설정 링크 받기",
+            "exact": true
+          },
+          "place": "tl"
+        }
+      ]
+    },
+    {
+      "id": "A-2",
+      "path": "/influencer/dashboard",
+      "as": "influencer",
+      "device": "mobile",
+      "steps": [
+        {
+          "wait": 900
+        },
+        {
+          "fill": {
+            "label": "게시물 주소",
+            "value": "instagram.com/daily.siwoo.makeup74"
+          }
+        },
+        {
+          "click": {
+            "role": "button",
+            "name": "게시물 주소 제출"
+          }
+        },
+        {
+          "wait": 800
+        },
+        {
+          "css": "footer{padding-bottom:48px!important}"
+        }
+      ],
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "label": "게시물 주소"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "text": "프로필이나 첫 화면이 아니라"
+          },
+          "place": "tr"
+        }
+      ],
+      "maxh": 88
+    }
+  ]
+}

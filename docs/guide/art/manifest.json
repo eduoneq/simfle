@@ -1,0 +1,198 @@
+{
+  "note": "simfle 사용설명서 그림. Higgsfield gpt_image_2_6(quality high, 투명 바탕)로 2026-12-12 생성. 스타일 기준(image_references)은 앱 일러스트 stamp-sheet(a9df0dc7)와 표지(f2e17c5e). 손질: scripts/guide/prepare-art.mjs. 소절 삽화 8장은 2026-12-13 같은 설정(1:1 1k)으로 추가 생성. 다시 만들 때 설정과 단가는 docs/HIGGSFIELD.md를 따릅니다. 역할별 빠른 안내(docs/guide/quick)의 표지 3장(3:2 1k)과 장 머리 3장(1:1 1k)은 2026-12-23 같은 설정으로 추가 생성(표지는 운영자 표지 ca320d29를 나머지의 image_references로 함께 넣음).",
+  "style": "무광 종이·잉크 검정 #0F0F10·라임 #C8F031 한 곳, 글자·로고·광택·발광 없음",
+  "items": [
+    {
+      "file": "cover.webp",
+      "job_id": "f2e17c5e-ac57-421a-b26c-042b66ffb0ba",
+      "format": "3:2 2k",
+      "subject": "요청서 → 상자 → 휴대폰 → 성과 차트 정물(표지)"
+    },
+    {
+      "file": "ch1-roles-keyring.webp",
+      "job_id": "cd1fb409-7337-4399-b6f4-494853af22bf",
+      "format": "1:1 1k",
+      "subject": "꼬리표 세 개 달린 열쇠고리(역할 셋) — 제1장"
+    },
+    {
+      "file": "ch2-product-search.webp",
+      "job_id": "c80178d3-6afc-443e-804d-f4f3e975c157",
+      "format": "1:1 1k",
+      "subject": "크림 용기와 돋보기 — 제2장"
+    },
+    {
+      "file": "ch3-stamp-review.webp",
+      "job_id": "606bf497-625e-4b09-8e6b-5a7fb4ad5794",
+      "format": "1:1 1k",
+      "subject": "도장과 체크된 요청서 — 제3장"
+    },
+    {
+      "file": "ch4-board-cards.webp",
+      "job_id": "63a9e6ff-b9ab-4d26-9d00-d22f523f03ae",
+      "format": "1:1 1k",
+      "subject": "카드 보드, 한 장만 들린 카드 — 제4장"
+    },
+    {
+      "file": "ch5-profile-fan.webp",
+      "job_id": "78c70ef2-b54f-4888-bc60-00d0c68b9967",
+      "format": "1:1 1k",
+      "subject": "프로필 카드 부채꼴과 돋보기 — 제5장"
+    },
+    {
+      "file": "ch6-mail-run.webp",
+      "job_id": "7725869a-1e45-4227-a377-2d61ae938d63",
+      "format": "1:1 1k",
+      "subject": "봉투와 재생 키캡 — 제6장"
+    },
+    {
+      "file": "ch7-report-strip.webp",
+      "job_id": "cfa92157-4ccb-4cf3-8393-e2dd94b8c118",
+      "format": "1:1 1k",
+      "subject": "말린 보고서 띠와 꺾은선 — 제7장"
+    },
+    {
+      "file": "ch8-switch-backup.webp",
+      "job_id": "a0ba6124-d30f-4fb0-8f03-af8b3db88f30",
+      "format": "1:1 1k",
+      "subject": "켜진 스위치와 종이 묶음 — 제8장"
+    },
+    {
+      "file": "ch9-parcel-clipboard.webp",
+      "job_id": "63dbe241-7ed1-48cc-a8df-5c8c8363d8e8",
+      "format": "1:1 1k",
+      "subject": "송장 붙은 상자와 클립보드 — 제9장"
+    },
+    {
+      "file": "ch10-phone-parcel.webp",
+      "job_id": "aa8e6c2b-a723-4469-877f-86d3ad2a9290",
+      "format": "1:1 1k",
+      "subject": "휴대폰과 작은 상자 — 제10장"
+    },
+    {
+      "file": "appA-tent-note.webp",
+      "job_id": "b9c8a9d5-2b97-45c5-88ef-0bba371d3e25",
+      "format": "1:1 1k",
+      "subject": "세워 둔 메모와 라임 탭 — 부록 A"
+    },
+    {
+      "file": "appB-binder-tabs.webp",
+      "job_id": "8cbba3c7-4542-4ca7-92bf-33a0d5a52063",
+      "format": "1:1 1k",
+      "subject": "색인 탭 바인더 — 부록 B"
+    },
+    {
+      "file": "appC-route-map.webp",
+      "job_id": "79ec2009-bae7-4de3-b53b-bc60ddfc41c1",
+      "format": "1:1 1k",
+      "subject": "경로가 그려진 종이 지도 — 부록 C"
+    },
+    {
+      "file": "role-operator.webp",
+      "job_id": "432bd9b9-c634-4bd5-b73b-6174bbd597bd",
+      "format": "1:1 1k",
+      "subject": "클립보드와 도장(운영자)"
+    },
+    {
+      "file": "role-advertiser.webp",
+      "job_id": "b738ba56-c2a2-40cb-9daf-f8054868a62d",
+      "format": "1:1 1k",
+      "subject": "리본 상자와 화장품 병(광고주)"
+    },
+    {
+      "file": "role-influencer.webp",
+      "job_id": "b531013e-6f91-44db-b6e8-97ec6a412283",
+      "format": "1:1 1k",
+      "subject": "거치대 휴대폰과 링 조명(인플루언서)"
+    },
+    {
+      "file": "phone-frame.webp",
+      "job_id": "ea9c2699-f67c-4ca1-9c68-151575014f6c",
+      "format": "9:16 2k",
+      "subject": "정면 휴대폰 틀(초록 화면을 뚫어 실제 캡처를 얹음)"
+    },
+    {
+      "file": "spot-chat.webp",
+      "job_id": "bb6108bd-a909-47fe-89b4-c4aa0242ef32",
+      "format": "1:1 1k",
+      "subject": "말풍선 두 개, 하나만 라임 테두리 — 2.3 분석 결과"
+    },
+    {
+      "file": "spot-swatches.webp",
+      "job_id": "f53f799c-b2c5-4553-a04a-2e7e6d2512b5",
+      "format": "1:1 1k",
+      "subject": "고리에 꿴 색 견본 칩, 한 장만 라임 — 부록 B"
+    },
+    {
+      "file": "spot-label-strip.webp",
+      "job_id": "2dd87d48-8dd1-436d-af51-ce098f02c2a9",
+      "format": "1:1 1k",
+      "subject": "이어진 운송장 띠와 펜 — 4.5"
+    },
+    {
+      "file": "spot-sheet-stack.webp",
+      "job_id": "65f6f5c3-4dce-4a57-80a0-44839f5cf0a6",
+      "format": "1:1 1k",
+      "subject": "쟁반 위 표 종이 묶음과 라임 체크 탭 — 5.7"
+    },
+    {
+      "file": "spot-csv-strip.webp",
+      "job_id": "728a339b-da3d-44bb-86ed-0f1f257a4f47",
+      "format": "1:1 1k",
+      "subject": "풀리는 표 종이 띠와 라임 연필 — 7.2"
+    },
+    {
+      "file": "spot-archive-boxes.webp",
+      "job_id": "8c8688ab-076c-4fac-9b02-e82255547745",
+      "format": "1:1 1k",
+      "subject": "쌓인 보관 상자와 라임 꼬리표 — 8.4"
+    },
+    {
+      "file": "spot-labels-sheet.webp",
+      "job_id": "feec1a31-8dba-47d8-9613-fa9cf7304f00",
+      "format": "1:1 1k",
+      "subject": "모눈 종이 위 송장 라벨 세 장과 라임 형광펜 — 9.7"
+    },
+    {
+      "file": "spot-chain-tag.webp",
+      "job_id": "c8cbcf9a-4319-4abf-8a28-80c5874bf9fc",
+      "format": "1:1 1k",
+      "subject": "맞물린 체인 고리와 꼬리표 — 10.6"
+    },
+    {
+      "file": "cover-operator.webp",
+      "job_id": "ca320d29-8727-4407-92c8-440834cd2ee2",
+      "format": "3:2 1k",
+      "subject": "요청서 · 카드 보드 · 상자 · 봉투와 보고서(운영자 빠른 안내 표지)"
+    },
+    {
+      "file": "cover-advertiser.webp",
+      "job_id": "14c61b5f-0ae4-4495-bac5-ca4eee221481",
+      "format": "3:2 1k",
+      "subject": "클립보드 요청서 · 체크 표시 프로필 카드 · 펜 얹은 상자 · 거치대 휴대폰(광고주 빠른 안내 표지)"
+    },
+    {
+      "file": "cover-influencer.webp",
+      "job_id": "3be95b5a-75c2-4566-ad95-a3453bce7c47",
+      "format": "3:2 1k",
+      "subject": "신청서 · 핀 꽂힌 주소 카드 · 열린 상자 · 삼각대 휴대폰과 체인 꼬리표(인플루언서 빠른 안내 표지)"
+    },
+    {
+      "file": "qs-op-day.webp",
+      "job_id": "e2dc35a5-2391-4f19-a065-dc35037e6e09",
+      "format": "1:1 1k",
+      "subject": "숫자 없는 벽시계, 짧은 바늘 하나만 라임 — 운영자 빠른 안내 제1장"
+    },
+    {
+      "file": "qs-ad-start.webp",
+      "job_id": "237d6d11-cebc-4d04-8457-13a4d721a982",
+      "format": "1:1 1k",
+      "subject": "라임 봉인 봉투에 묶인 열쇠 — 광고주 빠른 안내 제1장"
+    },
+    {
+      "file": "qs-inf-start.webp",
+      "job_id": "2052528a-ccd0-49af-84e8-5c30e7bb3c13",
+      "format": "1:1 1k",
+      "subject": "라임 클립 목걸이 이름표 — 인플루언서 빠른 안내 제1장"
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+[
+  {
+    "id": "6-1",
+    "path": "/admin/emails",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "css": "section[aria-label=\"메일 목록\"] li a"
+        }
+      }
+    ],
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "tab",
+          "name": "초안"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "css": "section[aria-label=\"메일 목록\"] li a"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "label": "받는 주소"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 4,
+        "target": {
+          "role": "button",
+          "name": "보내기 확정",
+          "exact": true
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "6-2",
+    "path": "/admin/emails?tab=approved",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "css": "section[aria-label=\"메일 목록\"] li a"
+        }
+      }
+    ],
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "button",
+          "name": "확정 취소",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "button",
+          "name": "보내기",
+          "exact": true
+        },
+        "place": "tr"
+      }
+    ]
+  },
+  {
+    "id": "6-3",
+    "path": "/admin/emails?tab=approved",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "css": "section[aria-label=\"메일 목록\"] li a"
+        }
+      },
+      {
+        "click": {
+          "role": "button",
+          "name": "보내기",
+          "exact": true
+        }
+      },
+      {
+        "css": "[role=presentation]>[aria-hidden=true]{background:#fff!important}"
+      }
+    ],
+    "clip": {
+      "role": "dialog"
+    },
+    "pad": 0,
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "button",
+          "name": "데모로 보내기",
+          "exact": true
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "6-4",
+    "path": "/admin/emails?tab=failed",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "css": "section[aria-label=\"메일 목록\"] li a"
+        }
+      }
+    ],
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "text": "사유: 수신 서버를 찾을 수 없어요"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "button",
+          "name": "받는 주소 고치기",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "label": "받는 주소"
+        },
+        "place": "tr"
+      }
+    ]
+  },
+  {
+    "id": "6-5",
+    "path": "/admin/campaigns/3?tab=automation",
+    "as": "admin",
+    "device": "desktop",
+    "viewport": {
+      "height": 1700
+    },
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "link",
+          "name": "메일 화면 열기",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "link",
+          "name": "자동화 화면 열기",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "link",
+          "name": "캠페인 정보 고치기 (모집 마감일)"
+        },
+        "place": "br"
+      },
+      {
+        "n": 4,
+        "target": {
+          "role": "button",
+          "name": "하루담 신청서 작업 재실행"
+        },
+        "place": "tl"
+      }
+    ],
+    "steps": [
+      {
+        "wait": 300
+      }
+    ],
+    "clip": {
+      "css": "div:has(> #campaign-automation)"
+    },
+    "pad": 12
+  },
+  {
+    "id": "6-6",
+    "path": "/admin/automation",
+    "as": "admin",
+    "device": "desktop",
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "tab",
+          "name": "실패"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "link",
+          "name": "캠페인 정보 고치기 (모집 마감일)"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "button",
+          "name": "하루담 신청서 작업 재실행"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 4,
+        "target": {
+          "role": "button",
+          "name": "하루담 신청서 작업 실행 기록 보기"
+        },
+        "place": "tr"
+      }
+    ]
+  },
+  {
+    "id": "6-7",
+    "path": "/admin/automation",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "role": "button",
+          "name": "하루담 신청서 작업 실행 기록 보기"
+        }
+      }
+    ],
+    "clip": {
+      "role": "dialog"
+    },
+    "pad": 0
+  }
+]

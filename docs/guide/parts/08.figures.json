@@ -1,0 +1,186 @@
+[
+  {
+    "id": "8-1",
+    "path": "/admin/settings",
+    "as": "admin",
+    "device": "desktop",
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "navigation",
+          "name": "설정 메뉴"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "text": "데모 발송",
+          "exact": true
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "css": "#mail summary"
+        },
+        "place": "bl"
+      }
+    ]
+  },
+  {
+    "id": "8-2",
+    "path": "/admin/settings",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "css": "#mail summary"
+        }
+      }
+    ],
+    "clip": {
+      "css": "#mail"
+    },
+    "pad": 8
+  },
+  {
+    "id": "8-3",
+    "path": "/admin/advertisers",
+    "as": "admin",
+    "device": "desktop",
+    "viewport": {
+      "height": 920
+    },
+    "steps": [
+      {
+        "css": "div.grid:has(#invite-company){column-gap:40px!important}"
+      }
+    ],
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "label": "회사명"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 2,
+        "target": {
+          "label": "이메일"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "label": "연결할 광고주"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 4,
+        "target": {
+          "role": "button",
+          "name": "초대하기",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 5,
+        "target": {
+          "role": "button",
+          "name": "재설정 링크 만들기"
+        },
+        "place": "tr"
+      }
+    ]
+  },
+  {
+    "id": "8-4",
+    "path": "/admin/backup",
+    "as": "admin",
+    "device": "desktop",
+    "viewport": {
+      "height": 880
+    },
+    "mutates": true,
+    "mutates_note": "[지금 백업]으로 수동 백업 1건(메모 ‘배포 전’)을 만듭니다. 백업 목록에 줄 하나가 보이게 하려는 것입니다.",
+    "steps": [
+      {
+        "fill": {
+          "label": "백업 메모",
+          "value": "배포 전"
+        }
+      },
+      {
+        "click": {
+          "role": "button",
+          "name": "지금 백업",
+          "exact": true
+        }
+      },
+      {
+        "wait": 1800
+      },
+      {
+        "click": {
+          "role": "button",
+          "name": "알림 닫기"
+        }
+      },
+      {
+        "wait": 600
+      }
+    ],
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "label": "백업 메모"
+        },
+        "place": "bl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "button",
+          "name": "지금 백업",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "button",
+          "name": "리허설 실행",
+          "exact": true
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "8-5",
+    "path": "/admin/backup",
+    "as": "admin",
+    "device": "desktop",
+    "mutates": true,
+    "mutates_note": "그림 8-4가 만든 백업 1건이 있는 상태를 그대로 찍습니다(데이터를 바꾸는 그림 뒤에 찍히도록 mutates 로 둡니다). 인계 요약은 ‘2/7 확인됨’입니다.",
+    "steps": [
+      {
+        "wait": 600
+      }
+    ],
+    "clip": {
+      "css": "div.shadow-card:has(#handover-checklist)"
+    },
+    "pad": 16
+  }
+]

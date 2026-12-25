@@ -1,0 +1,484 @@
+[
+  {
+    "id": "4-1",
+    "path": "/admin/campaigns",
+    "as": "admin",
+    "device": "desktop",
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "label": "캠페인 검색"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "button",
+          "name": "자동화 실패만"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "button",
+          "name": "보드",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 4,
+        "target": {
+          "role": "link",
+          "name": "CMP-0001"
+        },
+        "place": "tr"
+      }
+    ]
+  },
+  {
+    "id": "4-2",
+    "path": "/admin/campaigns/2",
+    "as": "admin",
+    "device": "desktop",
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "label": "상태",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "button",
+          "name": "인플루언서 추가"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "text": "참여 현황",
+          "exact": true
+        },
+        "place": "tr"
+      },
+      {
+        "n": 4,
+        "target": {
+          "role": "tablist",
+          "name": "캠페인 상세"
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "4-3",
+    "path": "/admin/campaigns/2",
+    "as": "admin",
+    "device": "desktop",
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "button",
+          "name": "@glow_jia 선정하기"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "button",
+          "name": "@seoa.skin 더보기"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "button",
+          "name": "표",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 4,
+        "target": {
+          "role": "link",
+          "name": "CSV 내보내기"
+        },
+        "place": "tr"
+      }
+    ],
+    "steps": [
+      {
+        "scrollTo": {
+          "text": "조혜원",
+          "exact": true
+        }
+      },
+      {
+        "wait": 300
+      }
+    ]
+  },
+  {
+    "id": "4-4",
+    "path": "/admin/campaigns/2",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "role": "button",
+          "name": "@seoa.skin 더보기"
+        }
+      },
+      {
+        "click": {
+          "role": "menuitem",
+          "name": "상세 열기"
+        }
+      },
+      {
+        "wait": 400
+      }
+    ],
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "text": "진행 단계",
+          "exact": true
+        },
+        "place": "tr"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "button",
+          "name": "중단하기",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "text": "게시물 주소",
+          "exact": true
+        },
+        "place": "tr"
+      }
+    ]
+  },
+  {
+    "id": "4-5",
+    "path": "/admin/campaigns/2",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "role": "tab",
+          "name": "배송·게시물·성과"
+        }
+      },
+      {
+        "wait": 800
+      },
+      {
+        "click": {
+          "role": "tab",
+          "name": "배송 완료"
+        }
+      },
+      {
+        "wait": 300
+      }
+    ],
+    "clip": {
+      "css": "div.shadow-card:has(ul[aria-label=\"배송·게시물 목록\"])"
+    },
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "tablist",
+          "name": "배송 상태로 거르기"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "button",
+          "name": "송장 CSV 올리기"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "button",
+          "name": "@subin_beautylog 배송 상태 바꾸기"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 4,
+        "target": {
+          "text": "자동 확인이 꺼져 있어요"
+        },
+        "place": "tr"
+      }
+    ]
+  },
+  {
+    "id": "4-6",
+    "path": "/admin/campaigns/2",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "role": "tab",
+          "name": "배송·게시물·성과"
+        }
+      },
+      {
+        "wait": 800
+      },
+      {
+        "click": {
+          "role": "tab",
+          "name": "발송 준비"
+        }
+      },
+      {
+        "click": {
+          "role": "button",
+          "name": "정서아",
+          "exact": true
+        }
+      },
+      {
+        "click": {
+          "role": "button",
+          "name": "@seoa.skin 송장 입력"
+        }
+      },
+      {
+        "wait": 300
+      }
+    ],
+    "clip": {
+      "css": "div.shadow-card:has(ul[aria-label=\"배송·게시물 목록\"])"
+    },
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "button",
+          "name": "배송지 입력 링크 복사"
+        },
+        "place": "bl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "text": "택배사",
+          "exact": true
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "label": "송장번호"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 4,
+        "target": {
+          "role": "button",
+          "name": "발송하기",
+          "exact": true
+        },
+        "place": "bl"
+      }
+    ]
+  },
+  {
+    "id": "4-7",
+    "path": "/admin/campaigns/2",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "role": "tab",
+          "name": "배송·게시물·성과"
+        }
+      },
+      {
+        "wait": 800
+      }
+    ],
+    "clip": {
+      "css": "#campaign-posts"
+    },
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "link",
+          "name": "https://www.instagram.com/p/Smp00000010/"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "button",
+          "name": "@subin_beautylog 게시 확인",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "button",
+          "name": "@subin_beautylog 반려",
+          "exact": true
+        },
+        "place": "tr"
+      }
+    ],
+    "pad": 0
+  },
+  {
+    "id": "4-8",
+    "path": "/admin/campaigns/3",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "role": "tab",
+          "name": "캠페인 정보"
+        }
+      },
+      {
+        "wait": 600
+      },
+      {
+        "css": "header.sticky, main nav[aria-label=\"위치\"], main > div > div.sf-rise:first-of-type, div[role=tabpanel] div.sf-rise.space-y-5 > :last-child { display: none !important; }"
+      },
+      {
+        "wait": 300
+      }
+    ],
+    "clip": {
+      "css": "main"
+    },
+    "pad": 0,
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "text": "자동화 2건이 실패했어요"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 2,
+        "target": {
+          "label": "모집 마감일"
+        },
+        "place": "br"
+      },
+      {
+        "n": 3,
+        "target": {
+          "label": "가이드 본문"
+        },
+        "place": "br"
+      },
+      {
+        "n": 4,
+        "target": {
+          "role": "button",
+          "name": "저장",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 5,
+        "target": {
+          "text": "자동화 준비 상태",
+          "exact": true
+        },
+        "place": "tr"
+      }
+    ]
+  },
+  {
+    "id": "4-9",
+    "path": "/admin/campaigns/1",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "role": "tab",
+          "name": "캠페인 정보"
+        }
+      },
+      {
+        "wait": 600
+      }
+    ],
+    "clip": {
+      "css": "#campaign-listing"
+    },
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "switch",
+          "name": "모집 목록에 공개"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "text": "목록에 보이는 조건",
+          "exact": true
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "link",
+          "name": "모집 목록 새 창으로 열기"
+        },
+        "place": "tr"
+      }
+    ]
+  }
+]

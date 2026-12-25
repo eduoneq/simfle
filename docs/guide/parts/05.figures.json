@@ -1,0 +1,340 @@
+[
+  {
+    "id": "5-1",
+    "path": "/admin/influencers",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "role": "button",
+          "name": "필터 더보기"
+        }
+      },
+      {
+        "wait": 400
+      }
+    ],
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "tablist",
+          "name": "채널 분류"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "label": "검색어"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "css": "div:has(> fieldset > legend:text-is(\"팔로워 규모\"))"
+        },
+        "place": "bl"
+      },
+      {
+        "n": 4,
+        "target": {
+          "role": "button",
+          "name": "필터 더보기"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 5,
+        "target": {
+          "label": "정렬"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 6,
+        "target": {
+          "role": "group",
+          "name": "보기 방식"
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "5-2",
+    "path": "/admin/influencers",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "role": "button",
+          "name": "이수아",
+          "exact": true
+        }
+      },
+      {
+        "wait": 700
+      }
+    ],
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "css": "[role=dialog] h3:text-is(\"채널 분류\")"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 2,
+        "target": {
+          "label": "태그 추가"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "button",
+          "name": "캠페인에 추가",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 4,
+        "target": {
+          "role": "button",
+          "name": "제안 메일 초안 만들기"
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "5-3",
+    "path": "/admin/influencers",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "role": "button",
+          "name": "이수아",
+          "exact": true
+        }
+      },
+      {
+        "wait": 700
+      },
+      {
+        "click": {
+          "role": "button",
+          "name": "캠페인에 추가",
+          "exact": true
+        }
+      },
+      {
+        "wait": 600
+      },
+      {
+        "click": {
+          "role": "radio",
+          "name": "시카 수분크림 50ml 시딩 캠페인 (CMP-0002)"
+        }
+      },
+      {
+        "wait": 300
+      },
+      {
+        "css": "[role=presentation]>[aria-hidden=true]{background:#fff!important}"
+      }
+    ],
+    "clip": {
+      "css": "[role=dialog]:has(#campaign-picker-search)"
+    },
+    "pad": 0,
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "label": "캠페인 검색"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "css": "[role=dialog]:has(#campaign-picker-search) label:has(input:checked)"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "css": "[role=dialog]:has(#campaign-picker-search) label:has(input:checked) span:text-is(\"신청 3\")"
+        },
+        "place": "bl"
+      },
+      {
+        "n": 4,
+        "target": {
+          "role": "button",
+          "name": "추가하기",
+          "exact": true
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "5-4",
+    "path": "/admin/influencers",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "role": "button",
+          "name": "이 페이지 24명 선택"
+        }
+      },
+      {
+        "wait": 500
+      }
+    ],
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "button",
+          "name": "이 페이지 선택 해제"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "checkbox",
+          "name": "정수아 선택"
+        },
+        "place": "bl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "button",
+          "name": "채널 분류 변경"
+        },
+        "place": "bl"
+      },
+      {
+        "n": 4,
+        "target": {
+          "role": "button",
+          "name": "캠페인에 추가",
+          "exact": true
+        },
+        "place": "tr"
+      }
+    ]
+  },
+  {
+    "id": "5-5",
+    "path": "/admin/import",
+    "as": "admin",
+    "device": "desktop",
+    "viewport": {
+      "height": 976
+    },
+    "steps": [
+      {
+        "wait": 200
+      }
+    ],
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "text": "인플루언서 시트 머리글",
+          "exact": true
+        },
+        "place": "tr"
+      },
+      {
+        "n": 2,
+        "target": {
+          "label": "올릴 시트의 국가"
+        },
+        "place": "bl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "css": "button:text-is(\"파일 고르기\")"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 4,
+        "target": {
+          "text": "가져온 인플루언서",
+          "exact": true
+        },
+        "place": "tr"
+      }
+    ]
+  },
+  {
+    "id": "5-6",
+    "path": "/admin/influencers",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "role": "button",
+          "name": "신시우",
+          "exact": true
+        }
+      },
+      {
+        "wait": 700
+      },
+      {
+        "scrollTo": {
+          "css": "[role=dialog] h3:text-is(\"연락처\")"
+        },
+        "block": "start",
+        "offset": 16
+      },
+      {
+        "wait": 300
+      }
+    ],
+    "clip": {
+      "role": "dialog"
+    },
+    "pad": 0,
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "css": "[role=dialog] h3:text-is(\"계정\")"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "button",
+          "name": "비밀번호 재설정 링크 만들기"
+        },
+        "place": "tl"
+      }
+    ]
+  }
+]

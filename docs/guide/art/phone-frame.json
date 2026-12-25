@@ -1,0 +1,12 @@
+{
+  "file": "phone-frame.webp",
+  "width": 790,
+  "height": 1600,
+  "screen": {
+    "x": 43,
+    "y": 52,
+    "w": 702,
+    "h": 1466
+  },
+  "radius_ratio": 0.11
+}

@@ -1,0 +1,307 @@
+[
+  {
+    "id": "3-1",
+    "path": "/admin/login",
+    "as": "guest",
+    "device": "desktop",
+    "clip": {
+      "css": "main"
+    },
+    "pad": 48,
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "label": "비밀번호"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "button",
+          "name": "로그인",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "button",
+          "name": "운영자 계정(이메일)으로 로그인"
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "3-2",
+    "path": "/admin",
+    "as": "admin",
+    "device": "desktop",
+    "viewport": {
+      "height": 734
+    },
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "text": "오늘 할 일",
+          "exact": true
+        },
+        "place": "tr"
+      },
+      {
+        "n": 2,
+        "target": {
+          "text": "핵심 지표",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "text": "최근 활동",
+          "exact": true
+        },
+        "place": "tr"
+      },
+      {
+        "n": 4,
+        "target": {
+          "role": "button",
+          "name": "홈 새로 고침"
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "3-3",
+    "path": "/admin",
+    "as": "admin",
+    "device": "desktop",
+    "clip": {
+      "css": "section[aria-labelledby^=\"dash-campaign-\"]"
+    },
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "css": "section[aria-labelledby^=\"dash-campaign-\"] > div:nth-child(2)"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "css": "section[aria-labelledby^=\"dash-campaign-\"] > div:nth-child(3) ul"
+        },
+        "place": "bl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "link",
+          "name": "참여 현황"
+        },
+        "place": "br"
+      }
+    ]
+  },
+  {
+    "id": "3-4",
+    "path": "/admin/requests",
+    "as": "admin",
+    "device": "desktop",
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "tab",
+          "name": "검토 중"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "label": "요청 검색"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "css": "tbody tr:first-child"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 4,
+        "target": {
+          "css": "tbody tr:nth-child(3) td:last-child"
+        },
+        "place": "tr"
+      }
+    ]
+  },
+  {
+    "id": "3-5",
+    "path": "/admin/requests/5",
+    "as": "admin",
+    "device": "desktop",
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "css": "[role=dialog] section.border-amber-200"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "css": "[role=dialog] section.border-amber-200 li:has(a)"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "button",
+          "name": "반려하기",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 4,
+        "target": {
+          "role": "button",
+          "name": "수락하기",
+          "exact": true
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "3-6",
+    "path": "/admin/requests/5",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "role": "button",
+          "name": "수락하기",
+          "exact": true
+        }
+      },
+      {
+        "wait": 400
+      }
+    ],
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "css": "[role=dialog]:has(#approve-note) ol"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 2,
+        "target": {
+          "label": "검토 메모"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "button",
+          "name": "수락하고 캠페인 만들기"
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "3-7",
+    "path": "/admin/requests/2?status=approved",
+    "as": "admin",
+    "device": "desktop",
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "link",
+          "name": "캠페인 보기"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "link",
+          "name": "자동화 실패 2건 확인"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "link",
+          "name": "검토하고 보내기"
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "3-8",
+    "path": "/admin/requests/5",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "role": "button",
+          "name": "반려하기",
+          "exact": true
+        }
+      },
+      {
+        "wait": 400
+      }
+    ],
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "label": "반려 사유"
+        },
+        "place": "br"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "button",
+          "name": "제품 정보(URL·가격)를 확인할 수 없어요."
+        },
+        "place": "bl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "css": "[role=dialog]:has(#reject-reason) .justify-end > button:last-child"
+        },
+        "place": "tl"
+      }
+    ]
+  }
+]

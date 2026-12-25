@@ -1,0 +1,407 @@
+{
+  "figures": [
+    {
+      "id": "10-1",
+      "path": "/influencer/register",
+      "as": "guest",
+      "device": "mobile",
+      "steps": [
+        {
+          "wait": 600
+        }
+      ],
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "label": "채널 아이디"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "label": "이메일"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 3,
+          "target": {
+            "label": "비밀번호"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 4,
+          "target": {
+            "role": "button",
+            "name": "가입하기",
+            "exact": true
+          },
+          "place": "tl"
+        }
+      ]
+    },
+    {
+      "id": "10-2",
+      "path": "/campaigns/1",
+      "as": "influencer",
+      "device": "mobile",
+      "steps": [
+        {
+          "wait": 900
+        },
+        {
+          "scrollTo": {
+            "role": "heading",
+            "name": "일정",
+            "exact": true
+          },
+          "block": "start",
+          "offset": 16
+        },
+        {
+          "click": {
+            "text": "광고 표시에 동의해요",
+            "exact": true
+          }
+        },
+        {
+          "wait": 300
+        },
+        {
+          "wait": 900
+        },
+        {
+          "css": "footer{padding-bottom:48px!important}"
+        }
+      ],
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "text": "으로 신청해요"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "text": "광고 표시에 동의해요",
+            "exact": true
+          },
+          "place": "tr"
+        },
+        {
+          "n": 3,
+          "target": {
+            "role": "button",
+            "name": "신청하기",
+            "exact": true
+          },
+          "place": "tl"
+        }
+      ]
+    },
+    {
+      "id": "10-3",
+      "path": "/influencer/dashboard",
+      "as": "influencer",
+      "device": "mobile",
+      "steps": [
+        {
+          "wait": 900
+        },
+        {
+          "css": "footer{padding-bottom:48px!important}"
+        }
+      ],
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "css": "[role='img'][aria-label^='참여 단계']"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "text": "지금 할 일",
+            "exact": true
+          },
+          "place": "tr"
+        },
+        {
+          "n": 3,
+          "target": {
+            "label": "게시물 주소"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 4,
+          "target": {
+            "role": "link",
+            "name": "배송 정보 보기"
+          },
+          "place": "tr"
+        }
+      ]
+    },
+    {
+      "id": "10-4",
+      "path": "/influencer/dashboard",
+      "as": "influencer",
+      "device": "mobile",
+      "steps": [
+        {
+          "wait": 900
+        },
+        {
+          "click": {
+            "role": "link",
+            "name": "배송 정보 보기"
+          }
+        },
+        {
+          "wait": 1200
+        }
+      ],
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "text": "발송됨",
+            "exact": true
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "role": "heading",
+            "name": "배송지",
+            "exact": true
+          },
+          "place": "tr"
+        },
+        {
+          "n": 3,
+          "target": {
+            "role": "heading",
+            "name": "배송 단계",
+            "exact": true
+          },
+          "place": "tr"
+        },
+        {
+          "n": 4,
+          "target": {
+            "role": "link",
+            "name": "배송 조회"
+          },
+          "place": "bl"
+        }
+      ]
+    },
+    {
+      "id": "10-5",
+      "path": "/influencer/dashboard",
+      "as": "influencer",
+      "device": "mobile",
+      "steps": [
+        {
+          "wait": 900
+        },
+        {
+          "click": {
+            "role": "link",
+            "name": "배송 정보 보기"
+          }
+        },
+        {
+          "wait": 1200
+        },
+        {
+          "scrollTo": {
+            "text": "자동 확인은"
+          }
+        },
+        {
+          "wait": 1200
+        },
+        {
+          "css": "footer{padding-bottom:48px!important}"
+        }
+      ],
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "label": "게시물 주소"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "role": "button",
+            "name": "게시물 주소 제출"
+          },
+          "place": "tl"
+        },
+        {
+          "n": 3,
+          "target": {
+            "text": "자동 확인은"
+          },
+          "place": "tr"
+        }
+      ]
+    },
+    {
+      "id": "10-6",
+      "path": "/influencer/me",
+      "as": "influencer",
+      "device": "mobile",
+      "steps": [
+        {
+          "wait": 900
+        }
+      ],
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "label": "휴대폰 번호"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "label": "받는 분"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 3,
+          "target": {
+            "label": "주소",
+            "exact": true
+          },
+          "place": "tr"
+        }
+      ]
+    },
+    {
+      "id": "10-7",
+      "path": "/influencer/me",
+      "as": "influencer",
+      "device": "mobile",
+      "steps": [
+        {
+          "wait": 900
+        },
+        {
+          "scrollTo": {
+            "css": "legend:text-is(\"채널\")"
+          },
+          "block": "start",
+          "offset": 16
+        },
+        {
+          "wait": 1200
+        },
+        {
+          "css": "footer{padding-bottom:48px!important}"
+        },
+        {
+          "css": "main p:has(> a[href='/privacy']){margin-right:22px!important}"
+        }
+      ],
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "label": "인스타그램"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "text": "팔로워 수",
+            "exact": false
+          },
+          "place": "tr"
+        },
+        {
+          "n": 3,
+          "target": {
+            "css": "main p:has(> a[href='/privacy'])"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 4,
+          "target": {
+            "role": "button",
+            "name": "저장",
+            "exact": true
+          },
+          "place": "tl"
+        }
+      ]
+    },
+    {
+      "id": "10-8",
+      "path": "/influencer/forgot",
+      "as": "guest",
+      "device": "mobile",
+      "steps": [
+        {
+          "wait": 600
+        },
+        {
+          "fill": {
+            "label": "이메일",
+            "value": "name@example.com"
+          }
+        },
+        {
+          "click": {
+            "role": "button",
+            "name": "재설정 링크 받기",
+            "exact": true
+          }
+        },
+        {
+          "wait": 900
+        },
+        {
+          "css": "footer{padding-bottom:48px!important}"
+        }
+      ],
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "text": "재설정 링크를 만들었어요"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "text": "지금은 메일이 실제로 나가지 않아요",
+            "exact": true
+          },
+          "place": "tr"
+        }
+      ]
+    }
+  ]
+}

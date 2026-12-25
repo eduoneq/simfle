@@ -1,0 +1,132 @@
+{
+  "name": "simfle",
+  "version": "1.0.0",
+  "date": "2026-11-25",
+  "decision": "기본 색 체계 = simfle Ink(무채색) + Lime 강조. 로그인 후 콘솔의 행동(버튼·링크·선택) 색만 053-meta Blue 유지(11/24 결정).",
+  "color": {
+    "brand": {
+      "ink": {
+        "value": "#0F0F10",
+        "use": "로고, 기본 글자, 랜딩 주 버튼, theme-color"
+      },
+      "lime": {
+        "value": "#C8F031",
+        "use": "형광펜 강조·아이콘 글자. 흰 바탕 위 글자색 금지"
+      },
+      "white": {
+        "value": "#FFFFFF",
+        "use": "바탕, 어두운 바탕 위 로고"
+      }
+    },
+    "neutral": {
+      "body": {
+        "value": "#3A3A3A",
+        "use": "본문"
+      },
+      "sub": {
+        "value": "#5C5C5C",
+        "use": "보조 글자"
+      },
+      "dim": {
+        "value": "#D2D2CE",
+        "use": "흐린 글자·비활성"
+      },
+      "line": {
+        "value": "#E4E4E0",
+        "use": "선"
+      },
+      "soft": {
+        "value": "#F4F4F1",
+        "use": "연한 바탕"
+      }
+    },
+    "console": {
+      "action": {
+        "value": "#006FFF",
+        "use": "콘솔 진행 막대·선택 표시 등 글자 없는 면(053-meta 배색 유지)"
+      },
+      "action-hover": {
+        "value": "#0060E0",
+        "use": "콘솔 주 버튼·숫자 방울·선택 탭(흰 글자 대비 5.6:1). 누름·마우스 올림은 #0050BD"
+      },
+      "action-subtle": {
+        "value": "#E1F1FF",
+        "use": "선택된 행·옅은 강조"
+      },
+      "link": {
+        "value": "#0066CC",
+        "use": "글 속 링크"
+      },
+      "panel": {
+        "value": "#0B1335",
+        "use": "콘솔 사이드바·어두운 패널"
+      },
+      "surface": {
+        "value": "#F4F9FF",
+        "use": "콘솔 바탕"
+      }
+    },
+    "status": {
+      "success": {
+        "value": "#047857",
+        "use": "완료·연결됨"
+      },
+      "warning": {
+        "value": "#B45309",
+        "use": "대기·주의·연동 필요"
+      },
+      "danger": {
+        "value": "#BE123C",
+        "use": "실패·반려"
+      },
+      "demo": {
+        "value": "#7C3AED",
+        "use": "데모·샘플 배지"
+      }
+    }
+  },
+  "font": {
+    "logo": {
+      "family": "IBM Plex Mono",
+      "weight": 500,
+      "letterSpacing": "-0.02em",
+      "use": "워드마크·숫자 강조"
+    },
+    "landing": {
+      "family": "IBM Plex Sans KR",
+      "weights": [
+        400,
+        500,
+        700
+      ],
+      "fallback": "Apple SD Gothic Neo, Malgun Gothic, sans-serif"
+    },
+    "console": {
+      "family": "Spoqa Han Sans Neo",
+      "weights": [
+        400,
+        500,
+        700
+      ],
+      "fallback": "Apple SD Gothic Neo, Noto Sans KR, Malgun Gothic, sans-serif"
+    },
+    "mono": {
+      "family": "IBM Plex Mono",
+      "weights": [
+        400,
+        500
+      ]
+    }
+  },
+  "radius": {
+    "sm": "8px",
+    "md": "14px",
+    "lg": "18px",
+    "icon": "22%"
+  },
+  "logo": {
+    "minWidthPx": 72,
+    "clearSpace": "글자 's' 높이만큼 사방 여백",
+    "files": "logo/svg, logo/png, icons"
+  }
+}

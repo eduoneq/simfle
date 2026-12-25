@@ -1,0 +1,594 @@
+[
+  {
+    "id": "2-1",
+    "path": "/",
+    "as": "guest",
+    "device": "desktop",
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "label": "제품 페이지 URL"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "label": "국가"
+        },
+        "place": "bl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "button",
+          "name": "무료 분석"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 4,
+        "target": {
+          "css": "[role=log]"
+        },
+        "place": "tr"
+      }
+    ]
+  },
+  {
+    "id": "2-2",
+    "path": "/",
+    "as": "guest",
+    "device": "desktop",
+    "steps": [
+      {
+        "fill": {
+          "label": "제품 페이지 URL",
+          "value": "https://shop.example.com/products/cica-cream"
+        }
+      },
+      {
+        "click": {
+          "role": "button",
+          "name": "무료 분석"
+        }
+      },
+      {
+        "wait": 1200
+      }
+    ],
+    "clip": {
+      "css": "[role=log]"
+    },
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "text": "shop.example.com"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "text": "분석 완료"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "text": "아래에서 결과를 확인하세요"
+        },
+        "place": "bl"
+      }
+    ]
+  },
+  {
+    "id": "2-3",
+    "path": "/",
+    "as": "guest",
+    "device": "mobile",
+    "steps": [
+      {
+        "fill": {
+          "label": "제품 페이지 URL",
+          "value": "https://shop.example.com/products/cica-cream"
+        }
+      },
+      {
+        "click": {
+          "role": "button",
+          "name": "무료 분석"
+        }
+      },
+      {
+        "wait": 1200
+      },
+      {
+        "scrollTo": {
+          "css": "[role=log]"
+        }
+      },
+      {
+        "wait": 400
+      }
+    ]
+  },
+  {
+    "id": "2-4",
+    "path": "/",
+    "as": "guest",
+    "device": "desktop",
+    "steps": [
+      {
+        "fill": {
+          "label": "제품 페이지 URL",
+          "value": "https://shop.example.com/products/cica-cream"
+        }
+      },
+      {
+        "click": {
+          "role": "button",
+          "name": "무료 분석"
+        }
+      },
+      {
+        "wait": 1500
+      },
+      {
+        "css": "#result > div{padding-top:28px!important;padding-bottom:28px!important} #result .relative > [aria-hidden=\"true\"] > div:nth-child(n+4){display:none!important}"
+      }
+    ],
+    "clip": {
+      "css": "#result"
+    },
+    "pad": 0,
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "text": "LIVE",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "text": "맞은 검색어"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "text": "Meta 광고 현황"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 4,
+        "target": {
+          "text": "광고에 등장한 계정"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 5,
+        "target": {
+          "role": "link",
+          "name": "전체 리스트 받기"
+        },
+        "place": "tr"
+      }
+    ]
+  },
+  {
+    "id": "2-5",
+    "path": "/",
+    "as": "guest",
+    "device": "desktop",
+    "steps": [
+      {
+        "scrollTo": {
+          "css": "#contact"
+        }
+      },
+      {
+        "fill": {
+          "label": "회사·브랜드명",
+          "value": "샘플코스메틱"
+        }
+      },
+      {
+        "fill": {
+          "label": "담당자 이름",
+          "value": "김담당"
+        }
+      },
+      {
+        "fill": {
+          "label": "연락처",
+          "value": "010-1234-5678"
+        }
+      },
+      {
+        "fill": {
+          "label": "제품 링크",
+          "value": "https://shop.example.com/products/cica-cream"
+        }
+      },
+      {
+        "click": {
+          "css": "#budget"
+        }
+      },
+      {
+        "click": {
+          "css": "#shorts"
+        }
+      },
+      {
+        "fill": {
+          "label": "문의 내용",
+          "value": "봄 신제품 출시에 맞춰 3월에 진행하고 싶습니다."
+        }
+      },
+      {
+        "click": {
+          "css": "#contact h2"
+        }
+      }
+    ],
+    "clip": {
+      "css": "#contact form"
+    },
+    "pad": 28,
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "label": "회사·브랜드명"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 2,
+        "target": {
+          "label": "월 예산"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 3,
+        "target": {
+          "label": "희망 쇼츠 광고 개수"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 4,
+        "target": {
+          "css": "#contact input[type=checkbox]"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 5,
+        "target": {
+          "role": "button",
+          "name": "상담 신청하고 전체 리스트 받기"
+        },
+        "place": "tr"
+      }
+    ]
+  },
+  {
+    "id": "2-6",
+    "path": "/apply",
+    "as": "guest",
+    "device": "desktop",
+    "steps": [
+      {
+        "fill": {
+          "label": "회사·브랜드명",
+          "value": "샘플코스메틱"
+        }
+      },
+      {
+        "fill": {
+          "label": "담당자 이름",
+          "value": "김담당"
+        }
+      },
+      {
+        "fill": {
+          "label": "연락처",
+          "value": "010-1234-5678"
+        }
+      },
+      {
+        "fill": {
+          "label": "제품명",
+          "value": "수분 진정 크림 50ml"
+        }
+      },
+      {
+        "fill": {
+          "label": "제품 페이지 주소",
+          "value": "https://shop.example.com/products/cica-cream"
+        }
+      },
+      {
+        "fill": {
+          "label": "가격(원)",
+          "value": "32000"
+        }
+      },
+      {
+        "fill": {
+          "label": "월 예산(원)",
+          "value": "3000000"
+        }
+      },
+      {
+        "fill": {
+          "label": "최소 인플루언서 수",
+          "value": "20"
+        }
+      },
+      {
+        "click": {
+          "css": "h1"
+        }
+      },
+      {
+        "wait": 300
+      },
+      {
+        "css": "form[aria-label=\"캠페인 요청\"] section[aria-labelledby=\"apply-section-3\"], form[aria-label=\"캠페인 요청\"] section[aria-labelledby=\"apply-section-4\"], form[aria-label=\"캠페인 요청\"] section[aria-labelledby=\"apply-section-4\"] + div{display:none!important} div:has(> form[aria-label=\"캠페인 요청\"]){padding-bottom:20px!important} form[aria-label=\"캠페인 요청\"] section[aria-labelledby=\"apply-section-2\"]{border-bottom-width:0!important}"
+      }
+    ],
+    "clip": {
+      "css": "div:has(> form[aria-label=\"캠페인 요청\"])"
+    },
+    "pad": 0,
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "css": "section[aria-labelledby=\"apply-section-1\"] .grid"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 2,
+        "target": {
+          "css": "section[aria-labelledby=\"apply-section-2\"] .grid"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "css": "aside > :first-child"
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "2-7",
+    "path": "/apply",
+    "as": "guest",
+    "device": "desktop",
+    "steps": [
+      {
+        "fill": {
+          "label": "회사·브랜드명",
+          "value": "샘플코스메틱"
+        }
+      },
+      {
+        "fill": {
+          "label": "담당자 이름",
+          "value": "김담당"
+        }
+      },
+      {
+        "fill": {
+          "label": "연락처",
+          "value": "010-1234-5678"
+        }
+      },
+      {
+        "fill": {
+          "label": "제품명",
+          "value": "수분 진정 크림 50ml"
+        }
+      },
+      {
+        "fill": {
+          "label": "제품 페이지 주소",
+          "value": "https://shop.example.com/products/cica-cream"
+        }
+      },
+      {
+        "fill": {
+          "label": "가격(원)",
+          "value": "32000"
+        }
+      },
+      {
+        "fill": {
+          "label": "월 예산(원)",
+          "value": "3000000"
+        }
+      },
+      {
+        "fill": {
+          "label": "최소 인플루언서 수",
+          "value": "20"
+        }
+      },
+      {
+        "click": {
+          "css": "h1"
+        }
+      },
+      {
+        "wait": 300
+      },
+      {
+        "css": "form[aria-label=\"캠페인 요청\"] section[aria-labelledby=\"apply-section-1\"], form[aria-label=\"캠페인 요청\"] section[aria-labelledby=\"apply-section-2\"]{display:none!important} aside{visibility:hidden!important}"
+      }
+    ],
+    "clip": {
+      "css": "form[aria-label=\"캠페인 요청\"]"
+    },
+    "pad": 28,
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "css": "section[aria-labelledby=\"apply-section-3\"] .grid"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "button",
+          "name": "더 알려주기"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "css": "form[aria-label=\"캠페인 요청\"] label:has(input[type=checkbox])"
+        },
+        "place": "bl"
+      },
+      {
+        "n": 4,
+        "target": {
+          "role": "button",
+          "name": "캠페인 요청 보내기"
+        },
+        "place": "tr"
+      }
+    ]
+  },
+  {
+    "id": "2-8",
+    "path": "/apply",
+    "as": "guest",
+    "device": "desktop",
+    "steps": [
+      {
+        "fill": {
+          "label": "회사·브랜드명",
+          "value": "샘플코스메틱"
+        }
+      },
+      {
+        "fill": {
+          "label": "담당자 이름",
+          "value": "김담당"
+        }
+      },
+      {
+        "fill": {
+          "label": "연락처",
+          "value": "010-1234-5678"
+        }
+      },
+      {
+        "fill": {
+          "label": "제품명",
+          "value": "수분 진정 크림 50ml"
+        }
+      },
+      {
+        "fill": {
+          "label": "제품 페이지 주소",
+          "value": "https://shop.example.com/products/cica-cream"
+        }
+      },
+      {
+        "fill": {
+          "label": "가격(원)",
+          "value": "32000"
+        }
+      },
+      {
+        "fill": {
+          "label": "월 예산(원)",
+          "value": "3000000"
+        }
+      },
+      {
+        "fill": {
+          "label": "최소 인플루언서 수",
+          "value": "20"
+        }
+      },
+      {
+        "click": {
+          "label": "개인정보 수집·이용에 동의해요"
+        }
+      },
+      {
+        "click": {
+          "role": "button",
+          "name": "캠페인 요청 보내기"
+        }
+      },
+      {
+        "wait": 2500
+      },
+      {
+        "css": "div:has(> section[role=\"status\"]) > div:has(> aside), div:has(> section[role=\"status\"]) > p{display:none!important} div:has(> section[role=\"status\"]){padding-top:16px!important;padding-bottom:16px!important}"
+      }
+    ],
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "css": "#track-link"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "role": "button",
+          "name": "링크 복사"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "text": "운영팀이 검토하고 있어요"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 4,
+        "target": {
+          "css": "ol[aria-label=\"진행 단계\"]"
+        },
+        "place": "tr"
+      }
+    ],
+    "clip": {
+      "css": "div:has(> section[role=\"status\"])"
+    },
+    "pad": 0,
+    "mutates": true
+  }
+]

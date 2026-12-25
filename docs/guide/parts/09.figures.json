@@ -1,0 +1,517 @@
+{
+  "figures": [
+    {
+      "id": "9-1",
+      "path": "/client/login",
+      "as": "guest",
+      "device": "desktop",
+      "clip": {
+        "css": "main .max-w-sm"
+      },
+      "pad": 12,
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "label": "이메일"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "label": "비밀번호"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 3,
+          "target": {
+            "role": "button",
+            "name": "로그인",
+            "exact": true
+          },
+          "place": "tl"
+        },
+        {
+          "n": 4,
+          "target": {
+            "text": "비밀번호를 잊었다면"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 5,
+          "target": {
+            "role": "link",
+            "name": "캠페인 요청하기"
+          },
+          "place": "br"
+        }
+      ]
+    },
+    {
+      "id": "9-2",
+      "path": "/client/dashboard",
+      "as": "client",
+      "device": "desktop",
+      "steps": [
+        {
+          "wait": 900
+        }
+      ],
+      "clip": {
+        "css": "main"
+      },
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "css": "section[aria-labelledby='todo-title']"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "css": "section[aria-labelledby='requests-title']"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 3,
+          "target": {
+            "role": "button",
+            "name": "진행 현황 링크 복사"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 4,
+          "target": {
+            "css": "section[aria-labelledby='metrics-title']"
+          },
+          "place": "tr"
+        }
+      ]
+    },
+    {
+      "id": "9-3",
+      "path": "/apply",
+      "as": "client",
+      "device": "desktop",
+      "steps": [
+        {
+          "wait": 600
+        }
+      ],
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "text": "광고주 계정 정보로 채웠어요"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "role": "button",
+            "name": "고치기"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 3,
+          "target": {
+            "label": "제품명"
+          },
+          "place": "tr"
+        }
+      ]
+    },
+    {
+      "id": "9-4",
+      "path": "/client/dashboard",
+      "as": "client",
+      "device": "desktop",
+      "steps": [
+        {
+          "click": {
+            "role": "link",
+            "name": "캠페인 보기"
+          }
+        },
+        {
+          "wait": 900
+        }
+      ],
+      "clip": {
+        "css": "main"
+      },
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "css": "main dl"
+          },
+          "place": "tl"
+        },
+        {
+          "n": 2,
+          "target": {
+            "role": "tablist"
+          },
+          "place": "tl"
+        },
+        {
+          "n": 3,
+          "target": {
+            "role": "button",
+            "name": "송장 파일 올리기"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 4,
+          "target": {
+            "css": "button[data-ship-row]:has-text('송장 입력')"
+          },
+          "place": "tl"
+        }
+      ]
+    },
+    {
+      "id": "9-5",
+      "path": "/client/dashboard",
+      "as": "client",
+      "device": "desktop",
+      "steps": [
+        {
+          "click": {
+            "role": "link",
+            "name": "송장 입력"
+          }
+        },
+        {
+          "wait": 700
+        },
+        {
+          "click": {
+            "css": "[data-ship-row]"
+          }
+        },
+        {
+          "wait": 700
+        }
+      ],
+      "clip": {
+        "role": "dialog"
+      },
+      "pad": 0,
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "label": "택배사"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "label": "송장번호"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 3,
+          "target": {
+            "role": "button",
+            "name": "송장 저장"
+          },
+          "place": "tl"
+        },
+        {
+          "n": 4,
+          "target": {
+            "role": "heading",
+            "name": "배송지",
+            "exact": true
+          },
+          "place": "tr"
+        }
+      ]
+    },
+    {
+      "id": "9-6",
+      "path": "/client/dashboard",
+      "as": "client",
+      "device": "desktop",
+      "steps": [
+        {
+          "click": {
+            "role": "link",
+            "name": "게시물 확인"
+          }
+        },
+        {
+          "wait": 700
+        },
+        {
+          "click": {
+            "css": "[data-ship-row]"
+          }
+        },
+        {
+          "wait": 700
+        },
+        {
+          "css": "[role='dialog'] p.tabular{width:fit-content}"
+        }
+      ],
+      "clip": {
+        "role": "dialog"
+      },
+      "pad": 0,
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "role": "link",
+            "name": "게시물 열기"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "text": "· 제출"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 3,
+          "target": {
+            "role": "button",
+            "name": "게시 확인",
+            "exact": true
+          },
+          "place": "tl"
+        },
+        {
+          "n": 4,
+          "target": {
+            "role": "button",
+            "name": "반려하기"
+          },
+          "place": "tr"
+        }
+      ]
+    },
+    {
+      "id": "9-7",
+      "path": "/client/dashboard",
+      "as": "client",
+      "device": "desktop",
+      "viewport": {
+        "height": 826
+      },
+      "steps": [
+        {
+          "click": {
+            "role": "link",
+            "name": "게시물 확인"
+          }
+        },
+        {
+          "wait": 700
+        },
+        {
+          "click": {
+            "css": "[data-ship-row]"
+          }
+        },
+        {
+          "wait": 700
+        },
+        {
+          "click": {
+            "role": "button",
+            "name": "반려하기"
+          }
+        },
+        {
+          "scrollTo": {
+            "role": "button",
+            "name": "반려 보내기"
+          }
+        }
+      ],
+      "clip": {
+        "role": "dialog"
+      },
+      "pad": 0,
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "label": "반려 사유"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "role": "button",
+            "name": "반려 보내기"
+          },
+          "place": "bl"
+        },
+        {
+          "n": 3,
+          "target": {
+            "role": "button",
+            "name": "취소",
+            "exact": true
+          },
+          "place": "tr"
+        }
+      ]
+    },
+    {
+      "id": "9-8",
+      "mutates": true,
+      "mutates_note": "로그인한 광고주(포근홈)로 캠페인 요청 1건을 새로 보냅니다(검토 중 요청과 광고주 행이 하나씩 늘어남). 9장 다른 그림보다 뒤에 둡니다.",
+      "path": "/apply",
+      "as": "client",
+      "device": "desktop",
+      "viewport": {
+        "height": 740
+      },
+      "steps": [
+        {
+          "wait": 600
+        },
+        {
+          "fill": {
+            "label": "제품명",
+            "value": "호텔식 차렵이불"
+          }
+        },
+        {
+          "fill": {
+            "label": "제품 페이지 주소",
+            "value": "https://example.com/pogeun/quilt"
+          }
+        },
+        {
+          "fill": {
+            "label": "가격(원)",
+            "value": "89000"
+          }
+        },
+        {
+          "fill": {
+            "label": "월 예산(원)",
+            "value": "3000000"
+          }
+        },
+        {
+          "fill": {
+            "label": "최소 인플루언서 수",
+            "value": "10"
+          }
+        },
+        {
+          "click": {
+            "label": "위 내용을 확인했고"
+          }
+        },
+        {
+          "click": {
+            "role": "button",
+            "name": "캠페인 요청 보내기"
+          }
+        },
+        {
+          "wait": 2500
+        }
+      ],
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "css": "section[role='status'] div:has(> #track-link)"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "css": "section[aria-live='polite']"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 3,
+          "target": {
+            "css": "ol[aria-label='진행 단계']"
+          },
+          "place": "tr"
+        }
+      ]
+    },
+    {
+      "id": "9-9",
+      "path": "/client/mypage",
+      "as": "client",
+      "device": "desktop",
+      "steps": [
+        {
+          "wait": 800
+        },
+        {
+          "css": "h1 + p{margin-top:14px!important}"
+        }
+      ],
+      "clip": {
+        "css": "div:has(> h1:text-is(\"계정 정보\"))"
+      },
+      "pad": 36,
+      "callouts": [
+        {
+          "n": 1,
+          "target": {
+            "text": "로그인 메일"
+          },
+          "place": "tr"
+        },
+        {
+          "n": 2,
+          "target": {
+            "css": "form > div:first-child"
+          },
+          "place": "tr",
+          "pad": 4
+        },
+        {
+          "n": 3,
+          "target": {
+            "role": "button",
+            "name": "저장",
+            "exact": true
+          },
+          "place": "tl"
+        },
+        {
+          "n": 4,
+          "target": {
+            "css": "div:has(> h1:text-is(\"계정 정보\")) > a"
+          },
+          "place": "tr"
+        }
+      ]
+    }
+  ]
+}

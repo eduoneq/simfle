@@ -1,0 +1,179 @@
+[
+  {
+    "id": "7-1",
+    "path": "/admin/performance",
+    "as": "admin",
+    "device": "desktop",
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "role": "link",
+          "name": "템플릿 받기"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 2,
+        "target": {
+          "label": "캠페인 연결"
+        },
+        "place": "br"
+      },
+      {
+        "n": 3,
+        "target": {
+          "role": "button",
+          "name": "파일 고르기"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 4,
+        "target": {
+          "role": "button",
+          "name": "올리기",
+          "exact": true
+        },
+        "place": "tl"
+      },
+      {
+        "n": 5,
+        "target": {
+          "text": "인식하는 열 이름"
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "7-2",
+    "path": "/admin/performance",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "role": "link",
+          "name": "샘플_메타광고_성과.csv"
+        }
+      },
+      {
+        "press": "ArrowDown"
+      },
+      {
+        "press": "ArrowDown"
+      },
+      {
+        "wait": 300
+      }
+    ],
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "label": "캠페인 연결"
+        },
+        "place": "br"
+      },
+      {
+        "n": 2,
+        "target": {
+          "label": "캠페인 이름으로 보기"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "css": "div.sf-rise.grid.grid-cols-2"
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "7-3",
+    "path": "/admin/performance?input=manual",
+    "as": "admin",
+    "device": "desktop",
+    "steps": [
+      {
+        "click": {
+          "text": "세부 항목 더 넣기"
+        }
+      },
+      {
+        "css": "form[aria-label=\"성과 직접 입력\"] div.grid:has(input[name=spend]){column-gap:40px!important}"
+      }
+    ],
+    "clip": {
+      "role": "form",
+      "name": "성과 직접 입력"
+    },
+    "pad": 8,
+    "callouts": [
+      {
+        "n": 1,
+        "target": {
+          "css": "form[aria-label=\"성과 직접 입력\"] select"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 2,
+        "target": {
+          "css": "form[aria-label=\"성과 직접 입력\"] input[name=date]"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 2,
+        "target": {
+          "label": "지출(원)"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "label": "ROAS(배)"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 3,
+        "target": {
+          "css": "form[aria-label=\"성과 직접 입력\"] input[name=purchases]"
+        },
+        "place": "tr"
+      },
+      {
+        "n": 4,
+        "target": {
+          "text": "세부 항목 더 넣기"
+        },
+        "place": "tl"
+      },
+      {
+        "n": 5,
+        "target": {
+          "role": "button",
+          "name": "성과 저장하기"
+        },
+        "place": "tl"
+      }
+    ]
+  },
+  {
+    "id": "7-4",
+    "path": "/client/dashboard",
+    "as": "client",
+    "device": "desktop",
+    "clip": {
+      "css": "section[aria-labelledby=\"metrics-title\"]"
+    },
+    "pad": 24,
+    "maxw": 150
+  }
+]

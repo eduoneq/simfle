@@ -1,0 +1,74 @@
+{
+  "note": "simfle 브랜드 일러스트. Higgsfield gpt_image_2_6(quality high, 1k, 투명 바탕)로 생성, stamp-sheet 를 나머지의 스타일 기준(image_references)으로 사용. 투명 여백을 잘라 320px WebP 로 저장(scripts/higgsfield/crop_webp.mjs).",
+  "generated": "2026-11-25",
+  "model": "gpt_image_2_6",
+  "style": "무광 종이·잉크 검정 #0F0F10·라임 #C8F031 한 곳, 글자·로고·광택·그라데이션 없음",
+  "items": [
+    {
+      "file": "/assets/illustrations/stamp-sheet.webp",
+      "job_id": "a9df0dc7-0159-416a-8b45-6950b6bb1a05",
+      "subject": "요청서 + 잉크 도장 + 형광펜 한 줄",
+      "use": "요청 대기열 빈 상태, 할 일 없음, 요청 폼 머리"
+    },
+    {
+      "file": "/assets/illustrations/key-tag.webp",
+      "job_id": "17a7b60f-955c-401d-9396-1cd6c45d0743",
+      "subject": "검정 열쇠 + 종이 꼬리표",
+      "use": "로그인 화면"
+    },
+    {
+      "file": "/assets/illustrations/parcel.webp",
+      "job_id": "14c1c657-c52c-4cae-818c-ab00703389bd",
+      "subject": "종이 상자 + 라임 테이프",
+      "use": "배송·제품 발송 빈 상태"
+    },
+    {
+      "file": "/assets/illustrations/envelope-check.webp",
+      "job_id": "2aca311c-51a4-46d9-a050-f39d98289e54",
+      "subject": "봉투 + 봉인 + 라임 체크",
+      "use": "메일 빈 상태"
+    },
+    {
+      "file": "/assets/illustrations/magnifier-cards.webp",
+      "job_id": "a8589b6e-e06e-4088-81be-a1857024a972",
+      "subject": "돋보기 + 프로필 카드 두 장",
+      "use": "인플루언서 검색 결과 없음"
+    },
+    {
+      "file": "/assets/illustrations/paper-stack.webp",
+      "job_id": "67cdac61-25dd-47b5-b0e4-348e21ae9711",
+      "subject": "종이 묶음 + 라임 색인",
+      "use": "백업 없음, 찾을 수 없는 화면"
+    },
+    {
+      "file": "/assets/illustrations/chart-sheet.webp",
+      "job_id": "7af05ad9-cadb-437d-b319-e33a6614ca36",
+      "subject": "막대 차트 종이, 가장 높은 막대만 라임",
+      "use": "성과 빈 상태"
+    },
+    {
+      "file": "/assets/illustrations/clipboard-list.webp",
+      "job_id": "064d3a7b-570b-445f-b9ba-edf86cc32d82",
+      "subject": "클립보드 체크리스트, 첫 줄 형광펜",
+      "use": "캠페인 빈 상태, 할 일 완료"
+    },
+    {
+      "file": "/assets/illustrations/plug-socket.webp",
+      "job_id": "fbaa548e-9f99-467f-b2e5-c37742e58318",
+      "subject": "꽂히기 전 플러그와 콘센트",
+      "use": "연동 필요"
+    },
+    {
+      "file": "/assets/illustrations/form-done.webp",
+      "job_id": "16d763cd-b50e-4aa9-b346-05f638903148",
+      "subject": "신청서 + 라임 체크 배지",
+      "use": "신청 접수 완료"
+    },
+    {
+      "file": "/assets/illustrations/keycap-run.webp",
+      "job_id": "8e263999-1c01-4c20-8e03-1f0fcaac3cf4",
+      "subject": "재생 표시 키캡",
+      "use": "자동화 실패 0건"
+    }
+  ]
+}
